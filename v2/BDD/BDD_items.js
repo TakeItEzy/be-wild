@@ -480,7 +480,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/poke-b11.png",
       price: 50,
       
-      qty_videgrenier: 4
+      qty_videgrenier: 2
     },
     {
       name: "Superball",
@@ -650,7 +650,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/feu10.png",
       price: 250,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 2
     },
     {
       name: "Pierre Foudre",
@@ -680,7 +680,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/lune10.png",
       price: 250,
       
-      qty_videgrenier: 2
+      qty_videgrenier: 3
     },
     {
       name: "Pierre Nuit",
@@ -870,7 +870,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/jaboca10.png",
       price: 150,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Baie Kika",
@@ -1901,7 +1901,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/XqHczdQ.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°079 - Éclat Magique",
@@ -1941,7 +1941,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/7Vurm5o.png",
       price: 425,
       
-      qty_videgrenier: 2
+      qty_videgrenier: 1
     },
 {
       name: "CT N°083 - Direct Toxik",
@@ -2721,7 +2721,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/jbrh5O1.png",
       price: 425,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
 {
       name: "CT N°161 - Distorsion",
@@ -2781,7 +2781,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/7Vurm5o.png",
       price: 425,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
 {
       name: "CT N°167 - Close Combat",
