@@ -2,51 +2,61 @@ $(document).ready(function() {
     //liste des catégories : yellow, ct, cs, survie, dressage, équipement, comestible, capture, évolutif
 
 var products = [{
-      name: "CT N°074 - Protection",
+      name: "Lumina Ball",
+      categories_videgrenier: "yellow",
+      categories_boutique: "none",
+      description: "Une ball spéciale qui permet de capturer un pokémon Obscur, sous réserve que les PV de l'Obscur aient été baissés aux 2/3 de ses PV maximums.",
+      imageUrl: "https://2img.net/i.imgur.com/ioAG4IF.png",
+      price: 1050,
+      
+      qty_videgrenier: 1
+    },
+{
+      name: "CT N°010 - Crocs Givre",
       categories_videgrenier: "yellow",
       categories_boutique: "none",
       description: "Permet d’apprendre la capacité associée au numéro de la capsule technique reçue. La capsule est à usage unique.",
-      imageUrl: "https://2img.net/i.imgur.com/OQ9GjNb.png",
+      imageUrl: "https://2img.net/i.imgur.com/RPwJTuI.png",
       price: 425,
       
       qty_videgrenier: 1
     },
 {
-      name: "CT N°097 - Vol",
+      name: "CT N°032 - Météores",
       categories_videgrenier: "yellow",
       categories_boutique: "none",
       description: "Permet d’apprendre la capacité associée au numéro de la capsule technique reçue. La capsule est à usage unique.",
-      imageUrl: "https://2img.net/i.imgur.com/jbrh5O1.png",
+      imageUrl: "https://2img.net/i.imgur.com/UefGNge.png",
       price: 425,
       
       qty_videgrenier: 1
     },
 {
-      name: "CT N°101 - Rayon Gemme",
+      name: "CT N°064 - Gonflette",
       categories_videgrenier: "yellow",
       categories_boutique: "none",
       description: "Permet d’apprendre la capacité associée au numéro de la capsule technique reçue. La capsule est à usage unique.",
-      imageUrl: "https://2img.net/i.imgur.com/wZib6U0.png",
+      imageUrl: "https://2img.net/i.imgur.com/pITz2Fs.png",
       price: 425,
       
       qty_videgrenier: 1
     },
 {
-      name: "CT N°142 - Hydrocanon",
-      categories_videgrenier: "yellow",
-      categories_boutique: "none",
-      description: "Permet d’apprendre la capacité associée au numéro de la capsule technique reçue. La capsule est à usage unique.",
-      imageUrl: "https://2img.net/i.imgur.com/FPjRElo.png",
-      price: 425,
-      
-      qty_videgrenier: 1
-    },
-{
-      name: "CT N°149 - Séisme",
+      name: "CT N°176 - Tourbi-Sable",
       categories_videgrenier: "yellow",
       categories_boutique: "none",
       description: "Permet d’apprendre la capacité associée au numéro de la capsule technique reçue. La capsule est à usage unique.",
       imageUrl: "https://2img.net/i.imgur.com/g682r6i.png",
+      price: 425,
+      
+      qty_videgrenier: 1
+    },
+{
+      name: "CT N°200 - Rafale Écailles",
+      categories_videgrenier: "yellow",
+      categories_boutique: "none",
+      description: "Permet d’apprendre la capacité associée au numéro de la capsule technique reçue. La capsule est à usage unique.",
+      imageUrl: "https://2img.net/i.imgur.com/XqHczdQ.png",
       price: 425,
       
       qty_videgrenier: 1
@@ -210,7 +220,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/ztXzvO3.png",
       price: 375,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Grosses Bottes",
@@ -370,7 +380,7 @@ var products = [{
       imageUrl: "https://media.pokemoncentral.it/wiki/7/7a/Rocciafredda_IV_Sprite_Zaino.png",
       price: 300,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Roche Royale",
@@ -480,7 +490,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/poke-b11.png",
       price: 50,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Superball",
@@ -700,7 +710,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/plante10.png",
       price: 250,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Pierre Soleil",
@@ -740,7 +750,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/protei10.png",
       price: 150,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Fer",
@@ -760,7 +770,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/calciu10.png",
       price: 150,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Zinc",
@@ -860,7 +870,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/cherri10.png",
       price: 150,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Baie Jaboca",
@@ -900,7 +910,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/lichii10.png",
       price: 150,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Baie Micle",
