@@ -2,16 +2,6 @@ $(document).ready(function() {
     //liste des catégories : yellow, ct, cs, survie, dressage, équipement, comestible, capture, évolutif
 
 var products = [{
-      name: "Lumina Ball",
-      categories_videgrenier: "yellow",
-      categories_boutique: "none",
-      description: "Une ball spéciale qui permet de capturer un pokémon Obscur, sous réserve que les PV de l'Obscur aient été baissés aux 2/3 de ses PV maximums.",
-      imageUrl: "https://2img.net/i.imgur.com/ioAG4IF.png",
-      price: 1050,
-      
-      qty_videgrenier: 1
-    },
-{
       name: "CT N°010 - Crocs Givre",
       categories_videgrenier: "yellow",
       categories_boutique: "none",
@@ -220,7 +210,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/ztXzvO3.png",
       price: 375,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Grosses Bottes",
@@ -490,7 +480,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/poke-b11.png",
       price: 50,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Superball",
@@ -510,7 +500,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/hyperb10.png",
       price: 300,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Potion",
@@ -600,7 +590,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/destin10.png",
       price: 350,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Pilule Talent",
@@ -640,7 +630,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/eau10.png",
       price: 250,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Pierre Éclat",
@@ -700,7 +690,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/nuit10.png",
       price: 250,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Pierre Plante",
@@ -710,7 +700,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/plante10.png",
       price: 250,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Pierre Soleil",
@@ -750,7 +740,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/protei10.png",
       price: 150,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
     {
       name: "Fer",
@@ -860,7 +850,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/abriko10.png",
       price: 150,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Baie Cherrim",
@@ -910,7 +900,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/lichii10.png",
       price: 150,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Baie Micle",
@@ -920,7 +910,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/micle10.png",
       price: 150,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Baie Oran",
@@ -2861,7 +2851,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/7Vurm5o.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°174 - Buée Noire",
@@ -3241,7 +3231,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/7Vurm5o.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°212 - Triple Axel",
