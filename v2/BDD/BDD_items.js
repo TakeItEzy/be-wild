@@ -1441,7 +1441,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/UefGNge.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°033 - Feuille Magik",
@@ -1581,7 +1581,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/RPwJTuI.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°047 - Ténacité",
@@ -1711,7 +1711,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/OQ9GjNb.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°060 - Demi-Tour",
@@ -2031,7 +2031,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/dKxitmG.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°092 - Possessif",
@@ -2151,7 +2151,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/UefGNge.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°104 - Mur de Fer",
@@ -2741,7 +2741,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/DiRjhnc.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°163 - Ultralaser",
@@ -3171,7 +3171,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/UefGNge.png",
       price: 425,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
 {
       name: "CT N°206 - Tempête Florale",
