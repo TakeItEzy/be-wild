@@ -109,7 +109,7 @@ var products = [{
       imageUrl: "https://www.pokepedia.fr/images/thumb/9/97/Miniature_Cape_Obscure_EV.png/32px-Miniature_Cape_Obscure_EV.png",
       price: 450,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Carton Rouge",
@@ -480,7 +480,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/poke-b11.png",
       price: 50,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Superball",
@@ -880,7 +880,7 @@ var products = [{
       imageUrl: "https://media.pokemoncentral.it/wiki/0/0d/Baccaki_III_Sprite_Zaino.png",
       price: 150,
       
-      qty_videgrenier: 0
+      qty_videgrenier: 1
     },
     {
       name: "Baie Lansatt",
@@ -900,7 +900,7 @@ var products = [{
       imageUrl: "https://i.servimg.com/u/f30/20/48/90/66/tm/lichii10.png",
       price: 150,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 2
     },
     {
       name: "Baie Micle",
@@ -1711,7 +1711,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/OQ9GjNb.png",
       price: 425,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
 {
       name: "CT N°060 - Demi-Tour",
@@ -3231,7 +3231,7 @@ var products = [{
       imageUrl: "https://2img.net/i.imgur.com/7Vurm5o.png",
       price: 425,
       
-      qty_videgrenier: 1
+      qty_videgrenier: 0
     },
 {
       name: "CT N°212 - Triple Axel",
